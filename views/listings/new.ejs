@@ -1,0 +1,114 @@
+<% layout("/layouts/boilerplate") -%>
+
+
+<body>
+  <div class="row mt-3">
+    <div class="col-8 offset-2">
+      <br />
+      <h3>Create a New Listing</h3>
+      <br />
+      <form
+        method="POST"
+        action="/listings"
+        novalidate
+        class="needs-validation"
+        enctype="multipart/form-data"
+      >
+        <div class="mb-3">
+          <label for="title" class="form-label">Title</label>
+          <input
+            name="listing[title]"
+            placeholder="Add a catchy title"
+            type="text"
+            class="form-control"
+            required
+          />
+          <div class="valid-feedback">Title looks good!</div>
+        </div>
+        <div class="mb-3">
+          <label for="description" class="form-label">Description</label>
+          <textarea
+            name="listing[description]"
+            placeholder="enter description"
+            class="form-control"
+            required
+          ></textarea>
+
+          <div class="invalid-feedback">Pleace enter a short description</div>
+        </div>
+
+        <div class="mb-3">
+          <label for="image" class="form-label">Upload Listing Image</label>
+          <input
+            name="listing[image]"
+            placeholder="enter image URL/Link"
+            type="file"
+            class="form-control"
+            required
+          />
+        </div>
+
+        <div class="row">
+          <div class="mb-3 col-md-4">
+            <label for="price" class="form-label">Price</label>
+            <input
+              name="listing[price]"
+              placeholder="1500"
+              type="number"
+              class="form-control"
+              required
+            />
+            <div class="invalid-feedback">Please enter a valid Price</div>
+          </div>
+          <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">Country</label>
+            <input
+              name="listing[country]"
+              placeholder="India"
+              type="text"
+              class="form-control"
+              required
+            />
+            <div class="invalid-feedback">Please enter the country name</div>
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="location" class="form-label">Location</label>
+          <input
+            name="listing[location]"
+            placeholder="Bareilly, Uttar Pradesh"
+            type="text"
+            class="form-control"
+            required
+          />
+          <div class="invalid-feedback">Please enter the Location</div>
+        </div>
+
+        <div class="mb-3">
+              <label class="form-label fw-semibold">Category</label>
+              <select class="form-select" name="listing[category]" required>
+                <option selected disabled>Choose category</option>
+                <option>Trending</option>
+                <option>Rooms</option>
+                <option>Iconic-Cities</option>
+                <option>Mountains</option>
+                <option>Castles</option>
+                <option>Amazing-Pools</option>
+                <option>Camping</option>
+                <option>Farms</option>
+                <option>Arctic</option>
+                <option>Boats</option>
+                <option>Domes</option>
+                <option>Beach</option>
+              </select>
+            </div>
+
+        <br /><br />
+
+        <button class="btn btn-dark add-btn">Add</button>
+        <br /><br />
+      </form>
+    </div>
+  </div>
+</body>
+
